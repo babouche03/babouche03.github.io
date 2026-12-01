@@ -10,7 +10,7 @@ hexo.extend.helper.register("page_title", function () {
   if (this.is_archive()) {
     title = this.__("nav.articles");
 
-    if (this.is_month()) {
+    if (this. ()) {
       title += ": " + this.page.year + "/" + this.page.month;
     } else if (this.is_year()) {
       title += ": " + this.page.year;
