@@ -18,7 +18,7 @@ let now = new Date();
 为此提供了两个辅助方法：Date.parse()和 Date.UTC()。
 Date.parse()方法接收一个表示日期的字符串参数，尝试将这个字符串转换为表示该日期的毫秒
 数
-比如，要创建一个表示“2019 年 5 月 23 日”的日期对象，可以使用以下代码：
+比如，要创建一个表示“2026 年 10 月 27 日”的日期对象，可以使用以下代码：
 ```javaScript
 let someDate = new Date(Date.parse("October 27, 2026"));
 ```
@@ -26,7 +26,7 @@ let someDate = new Date(Date.parse("October 27, 2026"));
 符串传给 Date 构造函数，那么 Date 会在后台调用 Date.parse()。换句话说，下面这行代码跟前面
 那行代码是等价的：
 ```javaScript
-let someDate = new Date("May 23, 2019");
+let someDate = new Date("October 27, 2026");
 ```
 Date.UTC()方法也返回日期的毫秒表示，但使用的是跟 Date.parse()不同的信息来生成这个值。
 传给 Date.UTC()的参数是年、零起点月数（1 月是 0，2 月是 1，以此类推） 、日（1~31） 、时（0~23）、
