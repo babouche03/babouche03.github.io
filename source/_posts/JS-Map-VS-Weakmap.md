@@ -144,7 +144,6 @@ attachMeta(domNode);
 
 ```javaScript
 const _data = new WeakMap();
-
 class Counter {
   constructor() {
     _data.set(this, { count: 0 });
