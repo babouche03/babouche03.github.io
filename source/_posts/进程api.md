@@ -1,3 +1,9 @@
+---
+title: 进程api
+author: Boyifan
+date: 2026-12-07 00:20:30
+tags:
+---
 # 操作系统中的 fork、exec、wait：原理与作用详解
 
 ## 一、什么是进程（Process）
